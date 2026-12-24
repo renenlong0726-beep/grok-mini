@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grok-mini"
+version = "0.1.0"
+description = "A tiny Python client for the Grok API (xAI). Zero dependencies."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "renenlong0726-beep"}]
+
+[project.scripts]
+grokmini = "grokmini.__main__:main"
+
+[tool.setuptools]
+packages = ["grokmini"]
